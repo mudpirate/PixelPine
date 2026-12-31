@@ -102,11 +102,12 @@
       const mobile = w < 640;
       const tablet = w <= 1024;
       const cx = w * (mobile ? 0.45 : tablet ? 0.27 : 0.36);
-      const top = h * (mobile ? 0.06 : 0.1);
-      const span = h * (mobile ? 0.35 : 0.8);
-      const pitch = span / (ROWS - 1);
-      const dx = pitch * (mobile ? 0.64 : 0.48);
       const towerMix = smoothstep(0.67, 0.86, p);
+      const top = h * (mobile ? 0.06 : 0.1);
+      // On phones the graphic grows taller as the finale arrives, filling the space above the bottom-anchored copy
+      const span = h * (mobile ? 0.44 + towerMix * 0.14 : 0.8);
+      const pitch = span / (ROWS - 1);
+      const dx = pitch * (mobile ? 0.64 - towerMix * 0.26 : 0.48);
       const scanP = clamp(p / 0.69);
       const scanRow = 0.5 + scanP * (ROWS - 1);
       const time = performance.now() / 1000;
@@ -147,7 +148,7 @@
         // tower width grows toward bottom; top stays thin
         const rowFrac = r / (ROWS - 1);
         const towerProfile = Math.pow(rowFrac, 1.42);
-        const towerW = 11 + towerProfile * (mobile ? 54 : 52);
+        const towerW = 11 + towerProfile * (mobile ? 54 + towerMix * 10 : 52);
         const towerInfluence = towerMix * smoothstep(0.02, 0.2, rowFrac + 0.05);
         const widthDots = lerp(baseW, Math.max(baseW, towerW), towerInfluence);
 
