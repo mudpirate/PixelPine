@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { gsap, prefersReduced } from '../motion.js';
 
-  let { pattern = 'bars', gap = 9, fps = 30, animateIn = true, alpha = 1, class: cls = '' } = $props();
+  let { pattern = 'bars', gap = 9, fps = 20, animateIn = true, alpha = 1, class: cls = '' } = $props();
 
   let canvasEl;
   let wrapEl;
@@ -76,7 +76,7 @@
       if (!w || !h) return;
       ctx.clearRect(0, 0, w, h);
       const e = clamp(state.enter);
-      const tt = time * 0.45; // slowed down so patterns drift gently instead of blinking fast
+      const tt = time * 0.08; // very slow, consistent drift — same speed every time the section appears — patterns breathe gently instead of blinking
 
       if (pattern === 'bars') {
         const n = w < 200 ? 10 : 12;
@@ -87,7 +87,7 @@
         const usable = bottom - top;
         for (let j = 0; j < n; j++) {
           const x = mx + sx * j;
-          const target = 0.3 + 0.28 * Math.sin(tt * 1.3 + j * 0.74) + 0.18 * Math.sin(tt * 0.62 + j * 1.9 + 1.1) + 0.3 * Math.sin((j / n) * 2.4);
+          const target = 0.34 + 0.15 * Math.sin(tt * 1.3 + j * 0.74) + 0.09 * Math.sin(tt * 0.62 + j * 1.9 + 1.1) + 0.3 * Math.sin((j / n) * 2.4);
           const hf = clamp(target, 0.16, 0.94) * (0.25 + 0.75 * e);
           const barTop = bottom - hf * usable;
           for (let y = bottom; y > top; y -= g) {
@@ -320,7 +320,7 @@
           }
         }
       }
-      if (!force) last = time;
+      // frame timing is handled in loop() below (last = ms timestamp of the previous frame)
     }
 
     function rayBand(r, rays) {
@@ -329,7 +329,9 @@
 
     function loop(now) {
       if (!running) return;
-      const dt = (now - last) / 1000;
+      // dt is real elapsed seconds since the previous frame (capped so tab-switches/scroll breaks can't jump the animation)
+      const dt = Math.min(Math.max((now - last) / 1000, 0), 0.25);
+      last = now;
       // throttle to fps
       acc += dt;
       if (acc >= 1 / fps) {
