@@ -13,19 +13,19 @@
   <div class="shell team-inner">
     <div class="team-head" data-reveal>
       <div>
-        <span class="eyebrow">The team <span class="count">— 03</span></span>
+        <span class="eyebrow">The people <span class="count">— 04</span></span>
         <h2 id="team-title" class="team-title">
-          Small team. <span class="soft">Senior hands.</span>
+          Three people. <span class="soft">Zero handoffs.</span>
         </h2>
       </div>
       <div class="team-head-side">
         <p class="team-lead">
-          No account managers and no handoffs. You talk directly to the founder, the developer and
-          the sales lead who design, build and ship your project — based in Noida, Uttar Pradesh,
-          working with businesses worldwide.
+          There is no account manager between you and the work, and nothing gets passed from desk
+          to desk. You speak directly to the founder, developer and sales lead who design, build
+          and launch your project — from Noida, Uttar Pradesh, for clients around the world.
         </p>
         <a class="team-link" href={WA_QUOTE_URL} target="_blank" rel="noopener noreferrer">
-          Talk to the team on WhatsApp
+          Message the team on WhatsApp
           <span class="team-link-arrow"><Icon name="arrow-right" size={16} /></span>
         </a>
       </div>

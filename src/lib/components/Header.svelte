@@ -175,10 +175,10 @@
       href={WA_QUOTE_URL}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Get a quote on WhatsApp"
+      aria-label="Request a quote on WhatsApp"
     >
       <span class="hbtn-icon"><Icon name="spark" size={19} /></span>
-      <span class="hbtn-label">Get a quote</span>
+      <span class="hbtn-label">Request a quote</span>
     </a>
 
     <button
@@ -248,13 +248,13 @@
             <span class="avatar-chip">AP</span>
             <span class="avatar-chip">PR</span>
           </div>
-          <span class="menu-live"><i></i> Free design in 48 hours</span>
+          <span class="menu-live"><i></i> Free homepage design in 48 hours</span>
         </div>
-        <h3>Have a project in mind?<br /><span class="soft">Let’s build it in code.</span></h3>
-        <p>Tell us about your business on WhatsApp. We’ll send a quote, websites like yours and a free homepage design.</p>
+        <h3>Got something to build?<br /><span class="soft">Let’s write it in code.</span></h3>
+        <p>Message us on WhatsApp with a bit about your business. We’ll reply with a quote, similar sites we’ve made and a free homepage design.</p>
         <CTA
           variant="primary"
-          label="Get a quote on WhatsApp"
+          label="Ask for a quote on WhatsApp"
           sub="No advance on Starter · No GST"
           icon="spark"
           onclick={() => {

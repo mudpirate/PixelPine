@@ -75,23 +75,23 @@
     <div class="hero-content shell" bind:this={contentEl}>
       <div class="hero-left">
         <div class="hero-price-block">
-          <p class="hero-from">Free homepage design in</p>
+          <p class="hero-from">Your free homepage design, ready in</p>
           <p class="hero-price"><span class="amount">48 hrs</span><span class="per">before you pay</span></p>
-          <p class="hero-perks">No advance on Starter · Free domain for 1 year · No GST</p>
+          <p class="hero-perks">Starter needs no advance · 1-year domain included · No GST</p>
         </div>
         <div class="hero-ctas">
           <CTA
             variant="primary"
             size="lg"
-            label="Get a quote"
-            sub="Free design in 48 hours"
+            label="Request a quote"
+            sub="Free design within 48 hours"
             icon="spark"
             onclick={() => scrollToTarget('#contact-card')}
           />
           <CTA
             variant="ghost"
             size="lg"
-            label="See plans"
+            label="Compare plans"
             icon="arrow-right"
             onclick={() => scrollToTarget('#pricing')}
           />
@@ -100,17 +100,17 @@
 
       <div class="hero-right">
         <h1 class="hero-title">
-          <span class="line-mask"><span>Websites, apps and</span></span>
-          <span class="line-mask"><span>AI agents, built in code.</span></span>
-          <span class="line-mask muted"><span>Made for your business,</span></span>
-          <span class="line-mask muted"><span>found on Google and by AI.</span></span>
+          <span class="line-mask"><span>Websites, apps and AI</span></span>
+          <span class="line-mask"><span>agents, crafted in code.</span></span>
+          <span class="line-mask muted"><span>Shaped for your business,</span></span>
+          <span class="line-mask muted"><span>found on Google and in AI.</span></span>
         </h1>
       </div>
     </div>
 
     <div class="hero-side-note" aria-hidden="true">
       <span class="dot"></span>
-      <span>Scroll to explore</span>
+      <span>Scroll to discover</span>
     </div>
   </div>
 </section>

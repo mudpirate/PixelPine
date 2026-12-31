@@ -10,32 +10,32 @@
     {
       n: '01',
       chip: 'TODAY',
-      lines: ['Tell us about', 'your business.'],
-      copy: 'Message us on WhatsApp with your business type and city. We send a quote and websites we built for similar businesses. No long forms, no pressure, no GST.',
+      lines: ['Share your business', 'and your city.'],
+      copy: 'Send us a WhatsApp with what you do and where you’re based. Back comes a quote plus sites we’ve built for similar businesses. No long forms, no pressure and no GST.',
       start: 0.11,
       end: 0.245,
     },
     {
       n: '02',
       chip: '48 HOURS',
-      lines: ['See your design,', 'free.'],
-      copy: 'Within 48 hours you see a homepage design made for your business — before paying anything. We write the text; you send photos, services and contact details.',
+      lines: ['Preview your', 'homepage, free.'],
+      copy: 'Within 48 hours, you’ll see a homepage design made for your business before paying anything. We handle the copy; you share the photos, services and contact info.',
       start: 0.26,
       end: 0.395,
     },
     {
       n: '03',
       chip: 'BUILD',
-      lines: ['A small advance,', 'or none.'],
-      copy: 'Starter needs no advance at all. On Plus, Pro and Max you pay 40% to start and the rest when you are happy. Do not like the first draft? Your 40% comes back.',
+      lines: ['Start with 40%,', 'or nothing at all.'],
+      copy: 'Starter asks for no advance. Plus, Pro and Max start with 40% down and the balance once you’re happy. If the first draft isn’t right, that 40% comes back to you.',
       start: 0.41,
       end: 0.545,
     },
     {
       n: '04',
       chip: 'LAUNCH',
-      lines: ['Pay when', 'you’re happy.'],
-      copy: 'Once you approve the finished website, we put it live on Cloudflare’s global network, submit it to Google, and hand over your domain, hosting and logins. Starter goes live in 2–3 days.',
+      lines: ['Happy with it?', 'We launch it.'],
+      copy: 'After you approve the finished site, we launch it on Cloudflare’s global network, submit it to Google and hand over your domain, hosting and logins. Starter usually takes 2–3 days.',
       start: 0.56,
       end: 0.69,
     },
@@ -49,7 +49,7 @@
   }));
 
   const FINAL_WORDS =
-    'Build it once. No monthly rent. No platform fee. Free domain for the first year.'.split(' ');
+    'One-time build. No monthly rent. No platform fee. Free domain for year one.'.split(' ');
 
   let target = 0;
   let progress = $state(0);
@@ -288,10 +288,10 @@
         style:opacity={band(progress, 0, 0.105, 0.0001, 0.03)}
         style:transform="translateY(calc(-50% + {(1 - band(progress, 0, 0.105, 0.0001, 0.03)) * 26}px))"
       >
-        <span class="eyebrow">Our process <span class="count">— 02</span></span>
-        <span class="mobile-day num">TODAY → LAUNCH · FREE DESIGN IN 48 HRS</span>
+        <span class="eyebrow">How we work <span class="count">— 02</span></span>
+        <span class="mobile-day num">HELLO → LIVE · FREE DESIGN IN 48 HRS</span>
         <h2 id="process-title" class="phase-title">
-          A simple process<br /><span class="soft">in four steps.</span>
+          Four steps,<br /><span class="soft">from hello to live.</span>
         </h2>
       </div>
 
@@ -321,8 +321,8 @@
         style:transform="translateY(calc(-50% + {(1 - finVis) * 34}px))"
         style:visibility={finVis < 0.01 ? 'hidden' : 'visible'}
       >
-        <span class="eyebrow">Build it once <span class="count">— the promise</span></span>
-        <span class="mobile-day num">NO MONTHLY PLATFORM FEE</span>
+        <span class="eyebrow">One-time build <span class="count">— the promise</span></span>
+        <span class="mobile-day num">OWN IT ONCE · NO MONTHLY PLATFORM FEE</span>
         <p class="final-statement">
           {#each FINAL_WORDS as word, i}
             <span class="fw" class:lit={i < wordsLit} class:accent-final={word === 'rent.'}>{word}</span>{' '}

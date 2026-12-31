@@ -1,6 +1,6 @@
 # Pixel Pine — marketing site
 
-An animated, dark-theme single-page site for **Pixel Pine** (Noida, Uttar Pradesh) — websites, apps and AI agents, built in code. Built with **Svelte 5**, **Vite**, **GSAP** and **Lenis**.
+An animated, dark-theme single-page site for **Pixel Pine** (Noida, Uttar Pradesh) — websites, apps and AI agents, crafted in code. Built with **Svelte 5**, **Vite**, **GSAP** and **Lenis**.
 
 ## Run
 
@@ -13,20 +13,20 @@ npm run preview  # preview the production build
 
 ## What's inside
 
-- **Hero** — headline "Websites, apps and AI agents, built in code.", free homepage design in 48 hours, quote/plans CTAs and a live project mock.
+- **Hero** — headline "Websites, apps and AI agents, crafted in code.", free homepage design in 48 hours, quote/plans CTAs and a live project mock.
 - **Approach** — bento of five services (Websites, AI Agents, Apps, Business Systems, Digital Marketing), live stats and team chips.
 - **Process** — four-step scroll-driven timeline: Today → 48 Hours (free design) → Build → Launch.
-- **Work** — pinned horizontal carousel of six Pixel Pine client builds, ending on "your free homepage design, ready by …".
+- **Work** — pinned horizontal carousel of six Pixel Pine client builds, ending on "your homepage design, free — ready by …".
 - **Team** — Nomesh Singh (Founder · Developer), Avra Paul (Developer), Prince Raghuvanshi (Sales Head).
-- **Pricing** — four quote-based tabs (Websites, Apps, AI Agents, Digital Marketing) with four plans each, promises, store notes, "what you pay for / what you never pay" comparison, extras and disclaimer. No fixed prices are published anywhere; every CTA opens WhatsApp with the selected plan prefilled or scrolls to the quote form.
-- **FAQ & contact** — 22 answers in three groups plus a WhatsApp-first contact card with a "leave your number" callback form (`#contact-card`).
+- **Pricing** — four quote-based tabs (Websites, Apps, AI Agents, Digital Marketing) with four plans each, promises, store notes, "The Pixel Pine way / Once you're live" comparison, extras and disclaimer. No fixed prices are published anywhere; every CTA opens WhatsApp with the selected plan prefilled or scrolls to the quote form.
+- **FAQ & contact** — 22 answers in three groups plus a WhatsApp-first contact card with a callback form (`#contact-card`).
 - **Footer** — IST clock, quick links, contact details.
 
 ## Editing content
 
 All copy, links, team, services, projects, pricing plans and FAQs live in [`src/lib/data.js`](src/lib/data.js). Change them there; components read from those exports.
 
-- Contact: `CONTACT` (`phone`, `phoneHref`, `email`, `whatsapp`, `location`, `hours`)
+- Contact: `CONTACT` (`phoneDisplay`, `phoneHref`, `email`, `whatsappBase`, `location`), plus `WA_QUOTE_URL` and `waLink()`
 - Team: `TEAM`
 - Services: `FEATURES`
 - Work: `PROJECTS`

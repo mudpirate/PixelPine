@@ -14,7 +14,7 @@
 
   <div class="shell approach-inner">
     <div class="approach-head" data-reveal>
-      <span class="eyebrow">What we build <span class="count">— 01</span></span>
+      <span class="eyebrow">What we do <span class="count">— 01</span></span>
     </div>
 
     <div class="bento">
@@ -24,24 +24,25 @@
         <div class="intro-copy">
           <h2 id="approach-title" class="h2" data-lines>
             <span class="line-mask"><span>Websites, apps and AI,</span></span>
-            <span class="line-mask soft"><span>built around your business.</span></span>
+            <span class="line-mask soft"><span>shaped around how you work.</span></span>
           </h2>
           <p class="lead">
-            Pixel Pine is a small studio in Noida, Uttar Pradesh, working with businesses across
-            India and abroad. We design it, write it, build it and keep it running — with one fixed
-            quote in writing before we start. No monthly platform fee. No GST.
+            Pixel Pine is an independent studio in Noida, Uttar Pradesh, partnering with businesses
+            across India and abroad. From first sketch to launch and upkeep, we handle the design,
+            copy and code under one written quote agreed upfront. There is no monthly platform fee,
+            and GST is never added.
           </p>
           <dl class="intro-stats">
-            <div><dt>19</dt><dd>businesses live on our websites</dd></div>
-            <div><dt>48 hrs</dt><dd>to your free homepage design</dd></div>
-            <div><dt>1 yr</dt><dd>free domain on every website</dd></div>
+            <div><dt>19</dt><dd>businesses running sites we built</dd></div>
+            <div><dt>48 hrs</dt><dd>for your free homepage design</dd></div>
+            <div><dt>1 yr</dt><dd>free domain with every website</dd></div>
           </dl>
         </div>
 
         <div class="intro-foot">
           <CTA
             variant="primary"
-            label="Get a quote"
+            label="Request a quote"
             icon="spark"
             onclick={() => scrollToTarget('#contact-card', { offset: -10 })}
           />
@@ -51,7 +52,7 @@
               <span>AP</span>
               <span>PR</span>
             </div>
-            <span>Nomesh, Avra &amp; Prince<br /><span class="soft">The team on your project.</span></span>
+            <span>Nomesh, Avra &amp; Prince<br /><span class="soft">The people building your project.</span></span>
           </div>
         </div>
       </article>

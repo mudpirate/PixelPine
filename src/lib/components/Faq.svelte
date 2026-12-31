@@ -28,11 +28,11 @@
   const phoneDigits = $derived(phone.replace(/\D/g, ''));
   const phoneValid = $derived(phoneDigits.length >= 10 && phoneDigits.length <= 15);
   const needValid = $derived(need.trim().length >= 4);
-  const nameError = $derived(attempted && !nameValid ? 'Tell us your name.' : '');
+  const nameError = $derived(attempted && !nameValid ? 'Please enter your name.' : '');
   const phoneError = $derived(
-    attempted && !phoneValid ? 'Enter a phone or WhatsApp number with 10–15 digits.' : ''
+    attempted && !phoneValid ? 'Please enter a phone or WhatsApp number (10–15 digits).' : ''
   );
-  const needError = $derived(attempted && !needValid ? 'Tell us what you need.' : '');
+  const needError = $derived(attempted && !needValid ? 'Please describe what you’re looking for.' : '');
 
   function toggleItem(key) {
     const opening = openKey !== key;
@@ -77,7 +77,7 @@
       return;
     }
     const biz = business.trim() ? ` from ${business.trim()}` : '';
-    const msg = `Hi Pixel Pine, I'm ${name.trim()}${biz}. Please call or WhatsApp me on ${phone.trim()}. I need: ${need.trim()}`;
+    const msg = `Hello Pixel Pine, this is ${name.trim()}${biz}. You can reach me on ${phone.trim()}. I’m looking for: ${need.trim()}`;
     const url = waLink(msg);
     sentName = name.trim();
     sentUrl = url;
@@ -109,12 +109,12 @@
 
   <div class="shell faq-inner">
     <div class="faq-head" data-reveal>
-      <span class="eyebrow">FAQ <span class="count">— 06 · {totalQuestions} answers, zero small print</span></span>
+      <span class="eyebrow">FAQ <span class="count">— 06 · {totalQuestions} answers, plain and simple</span></span>
       <div class="faq-head-row">
-        <h2 id="faq-title" class="h2">Your questions. <span class="soft">Our answers.</span></h2>
+        <h2 id="faq-title" class="h2">You ask. <span class="soft">We explain.</span></h2>
         <p class="faq-lead">
-          Plans, payments, domain, apps and AI agents. If your question isn’t here, message us
-          on WhatsApp — a real person on the team will answer.
+          From plans and payments to domains, apps and AI agents. Can’t find what you’re after?
+          Message us on WhatsApp and someone from the actual team will reply.
         </p>
       </div>
     </div>
@@ -152,21 +152,21 @@
               <span>AP</span>
               <span>PR</span>
             </div>
-            <span class="contact-live"><i></i> On WhatsApp · Noida</span>
+            <span class="contact-live"><i></i> WhatsApp · Based in Noida</span>
           </div>
 
-          <h3>Tell us what you need.<br /><span class="soft">Leave your number.</span></h3>
+          <h3>Describe your project.<br /><span class="soft">We’ll ring you back.</span></h3>
           <p class="contact-copy">
-            We’ll call you back, or send a quote and sample websites on WhatsApp. Free homepage
-            design in 48 hours — no advance on Starter.
+            We can ring you back, or reply on WhatsApp with a quote and examples of our work. Your
+            homepage design is free and ready within 48 hours — and Starter needs no advance.
           </p>
 
           <div class="contact-cta">
             <CTA
               variant="primary"
               size="lg"
-              label="WhatsApp us"
-              sub="Fastest reply · No GST"
+              label="Message on WhatsApp"
+              sub="Quickest reply · No GST"
               icon="spark"
               href={WA_QUOTE_URL}
               newTab
@@ -176,7 +176,7 @@
                 <span>NS</span>
                 <span>PR</span>
               </div>
-              <span>Talk directly<br /><b>to who builds it</b></span>
+              <span>Talk to the people<br /><b>who build it</b></span>
             </div>
           </div>
 
@@ -188,7 +188,7 @@
               aria-controls="callback-panel"
               onclick={toggleForm}
             >
-              <span>Or leave your number, we’ll call you back</span>
+              <span>Prefer a callback? Leave your number</span>
               <span class="email-chev" class:open={formOpen}><Icon name="chevron-down" size={18} /></span>
             </button>
 
@@ -197,12 +197,12 @@
                 {#if !requestSent}
                   <form class="email-form" onsubmit={sendRequest} novalidate>
                     <label class="field" class:has-error={Boolean(nameError)}>
-                      <span>Your name <b>*</b></span>
+                      <span>Name <b>*</b></span>
                       <input
                         type="text"
                         name="name"
                         autocomplete="name"
-                        placeholder="e.g. Priya Sharma"
+                        placeholder="e.g. Ananya Verma"
                         bind:this={nameInputEl}
                         bind:value={name}
                         aria-invalid={Boolean(nameError)}
@@ -211,12 +211,12 @@
                     </label>
 
                     <label class="field" class:has-error={Boolean(phoneError)}>
-                      <span>Phone / WhatsApp <b>*</b></span>
+                      <span>Phone or WhatsApp <b>*</b></span>
                       <input
                         type="tel"
                         name="phone"
                         autocomplete="tel"
-                        placeholder="+91 98765 43210"
+                        placeholder="+91 98100 12345"
                         bind:value={phone}
                         aria-invalid={Boolean(phoneError)}
                       />
@@ -224,22 +224,22 @@
                     </label>
 
                     <label class="field">
-                      <span>Business <span class="opt">(optional)</span></span>
+                      <span>Company <span class="opt">(optional)</span></span>
                       <input
                         type="text"
                         name="business"
                         autocomplete="organization"
-                        placeholder="Your business or city"
+                        placeholder="Company name or city"
                         bind:value={business}
                       />
                     </label>
 
                     <label class="field field-area" class:has-error={Boolean(needError)}>
-                      <span>What do you need? <b>*</b></span>
+                      <span>How can we help? <b>*</b></span>
                       <textarea
                         name="need"
                         rows="3"
-                        placeholder="A website, an app, an AI chatbot…"
+                        placeholder="A new website, app, AI agent…"
                         bind:value={need}
                         aria-invalid={Boolean(needError)}
                       ></textarea>
@@ -248,21 +248,22 @@
 
                     <button type="submit" class="btn btn-ghost email-send">
                       <span class="btn-disc"><Icon name="arrow-right" size={18} /></span>
-                      <span class="btn-label"><span>Send on WhatsApp</span></span>
+                      <span class="btn-label"><span>Send via WhatsApp</span></span>
                     </button>
                     <p class="email-fine">
-                      Opens WhatsApp with your message ready to send. Nothing is stored on this page.
+                      WhatsApp opens with your message already filled in and ready to send. Nothing
+                      is saved on this page.
                     </p>
                   </form>
                 {:else}
                   <div class="mail-sent" role="status">
                     <span class="mail-sent-icon"><Icon name="check" size={20} /></span>
-                    <p class="mail-sent-title">Your message is ready.</p>
+                    <p class="mail-sent-title">Your message is drafted.</p>
                     <p class="mail-sent-copy">
-                      Thanks <b>{sentName}</b> — WhatsApp opened in a new tab with your note. If
-                      it didn’t, <a class="sent-link" href={sentUrl} target="_blank" rel="noopener noreferrer">open WhatsApp here</a>.
+                      Thanks, <b>{sentName}</b>. WhatsApp should have opened in a new tab with your
+                      note. If it didn’t, <a class="sent-link" href={sentUrl} target="_blank" rel="noopener noreferrer">open WhatsApp here</a>.
                     </p>
-                    <button type="button" class="link-underline" onclick={resetRequest}>Edit details</button>
+                    <button type="button" class="link-underline" onclick={resetRequest}>Change details</button>
                   </div>
                 {/if}
               </div>

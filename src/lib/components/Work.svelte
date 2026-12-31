@@ -11,8 +11,8 @@
   } from '../motion.js';
 
   const READY = readyDate();
-  const LINE1 = 'Built in code.'.split('');
-  const LINE2 = 'Found everywhere.'.split('');
+  const LINE1 = 'Crafted in code.'.split('');
+  const LINE2 = 'Seen everywhere.'.split('');
   const CARD_COUNT = PROJECTS.length + 1; // projects + "your website" card
   const LAST = CARD_COUNT - 1;
 
@@ -143,7 +143,7 @@
     </div>
 
     <div class="work-eyebrow">
-      <span class="eyebrow">Our work <span class="count">— 03</span></span>
+      <span class="eyebrow">Client work <span class="count">— 03</span></span>
     </div>
 
     <!-- Wave typography behind the carousel -->
@@ -176,7 +176,7 @@
                 <span class="sc-pill">Join us</span>
               </div>
               <div class="sc-alma-title">
-                <span class="sc-kicker">Football &amp; heritage club — Since 1981</span>
+                <span class="sc-kicker">Heritage &amp; football club · Est. 1981</span>
                 <h4>ADIBASI<br />TARZAN CLUB</h4>
               </div>
               <div class="sc-alma-media">
@@ -223,7 +223,7 @@
                   <span class="sc-logo">CYBERNEX</span>
                   <span class="sc-links"><i>Cyber crime</i><i>Cases</i><i>Contact</i></span>
                 </div>
-                <span class="sc-kicker light">Cyber crime lawyers — Lalbazar, Kolkata</span>
+                <span class="sc-kicker light">Cyber crime law practice · Lalbazar, Kolkata</span>
               </div>
               <div class="sc-euph-media">
                 <img src={p.img} alt="Abstract deep blue hero visual" loading="lazy" />
@@ -268,7 +268,7 @@
 
       <!-- Final "ready on" card -->
       <div class="carousel-card" style={cardStyle(PROJECTS.length)}>
-        <article class="site-card v-ready" aria-label="Your free homepage design, ready by {READY}" aria-hidden={!isActive(PROJECTS.length)}>
+        <article class="site-card v-ready" aria-label="Your free homepage design — ready by {READY}" aria-hidden={!isActive(PROJECTS.length)}>
           <div class="ready-lattice" aria-hidden="true"></div>
           <div class="ready-inner">
             <span class="ready-icon" aria-hidden="true">
@@ -277,9 +277,9 @@
                 <path d="M10.5 10.5l3.2 8.2 2.3-4.4 4.4-2.3-8.2-3.2 1.7 4.7" stroke-linejoin="round" />
               </svg>
             </span>
-            <p class="ready-line">Your free homepage design, ready by</p>
+            <p class="ready-line">Your homepage design, free — ready by</p>
             <p class="ready-date">{READY}</p>
-            <p class="ready-foot">Within 48 hours of your first message —<br />see the design before you pay anything.</p>
+            <p class="ready-foot">Just 48 hours from your first message —<br />you’ll see it before paying a thing.</p>
           </div>
         </article>
       </div>
@@ -300,7 +300,7 @@
               <span class="work-count num">0{LAST + 1} <span class="soft">/ 0{LAST + 1}</span></span>
               <div>
                 <p class="work-brand">YOUR BUSINESS</p>
-                <p class="work-tag">Next in line · Free design in 48 hours</p>
+                <p class="work-tag">Up next · Free design in 48 hours</p>
               </div>
             {/if}
           </div>
@@ -310,11 +310,11 @@
       <div class="work-hint" style:opacity={infoOpacity}>
         <span class="num">{String(activeIdx + 1).padStart(2, '0')} / {String(CARD_COUNT).padStart(2, '0')}</span>
         <span class="hint-rule"><i style="transform:scaleX({(activeIdx + 1) / CARD_COUNT})"></i></span>
-        <span>Scroll to browse</span>
+        <span>Keep scrolling to browse</span>
       </div>
 
       <div class="work-intro-hint" style:opacity={introHintOpacity}>
-        <span class="scroll-dot"></span> Scroll — six Pixel Pine clients, then yours
+        <span class="scroll-dot"></span> Scroll — six Pixel Pine clients, then you
       </div>
     </div>
   </div>

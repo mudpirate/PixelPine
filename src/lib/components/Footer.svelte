@@ -54,24 +54,24 @@
   <div class="shell footer-inner">
     <div class="footer-top">
       <div class="footer-cta" data-reveal>
-        <span class="eyebrow">Next step <span class="count">— your move</span></span>
+        <span class="eyebrow">Your turn <span class="count">— say hello</span></span>
         <h2 id="footer-title" class="footer-h2">
-          <span class="soft">Tell us about your business.</span><br />
-          See your design, free.
+          <span class="soft">Share a little about your business.</span><br />
+          Preview your design for free.
         </h2>
         <div class="footer-buttons">
           <CTA
             variant="primary"
             size="lg"
-            label="Get a quote on WhatsApp"
-            sub="Free design in 48 hours"
+            label="Ask for a quote on WhatsApp"
+            sub="Free design within 48 hours"
             icon="spark"
             onclick={() => window.open(WA_QUOTE_URL, '_blank', 'noopener')}
           />
           <CTA
             variant="ghost"
             size="lg"
-            label="See plans"
+            label="Browse the plans"
             icon="arrow-right"
             onclick={() => scrollToTarget('#pricing', { offset: -10 })}
           />
@@ -80,7 +80,7 @@
 
       <div class="footer-links" data-reveal>
         <div class="link-col">
-          <span class="link-head">Explore</span>
+          <span class="link-head">Find your way</span>
           <nav aria-label="Footer explore">
             {#each explore as item}
               <a href={item.href} onclick={(e) => go(e, item.href)}>{item.label}</a>
@@ -93,7 +93,7 @@
           <nav aria-label="Footer contact">
             <a href="mailto:{CONTACT.email}">{CONTACT.email}</a>
             <a href={CONTACT.phoneHref}>{CONTACT.phoneDisplay}</a>
-            <a href={WA_QUOTE_URL} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+            <a href={WA_QUOTE_URL} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
             <span class="link-note">Noida, Uttar Pradesh<br />India</span>
           </nav>
         </div>
@@ -121,7 +121,7 @@
   <div class="footer-bar">
     <div class="shell footer-bar-inner">
       <span>© Pixel Pine 2026 — ALL RIGHTS RESERVED.</span>
-      <span class="bar-mid">Websites, apps and AI agents, built in code.</span>
+      <span class="bar-mid">Websites, apps and AI agents, crafted in code.</span>
       <span class="bar-time num">NOIDA {istTime} ({istZone})</span>
     </div>
   </div>

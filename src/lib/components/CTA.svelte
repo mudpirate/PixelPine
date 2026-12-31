@@ -4,7 +4,7 @@
 
   let {
     variant = 'ghost',
-    label = 'Book a call',
+    label = 'Start a project',
     sub = '',
     icon = 'arrow-right',
     size = '',
