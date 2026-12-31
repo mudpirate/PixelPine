@@ -126,9 +126,9 @@
               if (d > pad) continue;
               const inside = clamp(1 - d / (g * 0.8));
               if (inside <= 0.02) continue;
-              const sweep = 0.62 + 0.38 * Math.sin(tt * 1.5 - s * 0.85 + (x - cx) * 0.05);
+              const sweep = 0.5 + 0.5 * Math.sin(tt * 2.6 - s * 0.85 + (x - cx) * 0.05);
               const grow = clamp(e * 1.5 - s * 0.1);
-              dot(x, y, g * 0.31 * Math.sqrt(inside) * (0.82 + 0.25 * sweep), inside * grow * (0.55 + 0.45 * sweep));
+              dot(x, y, g * 0.31 * Math.sqrt(inside) * (0.74 + 0.42 * sweep), inside * grow * (0.38 + 0.62 * sweep));
             }
           }
         }
@@ -145,17 +145,17 @@
             const cx = ox + c * cw;
             const cy = oy + r * ch;
             const h1 = hash(c + 3, r + 1);
-            const wave = 0.5 + 0.5 * Math.sin(tt * 1.05 + c * 0.62 + r * 1.4 + h1 * 4);
+            const wave = 0.5 + 0.5 * Math.sin(tt * 1.9 + c * 0.62 + r * 1.4 + h1 * 4);
             const v = h1 * 0.45 + wave * 0.55;
             const onF = clamp((v - 0.34) / 0.24); // soft fade in/out instead of a hard on/off blink
-            const inten = 0.14 + onF * (0.41 + 0.45 * clamp((v - 0.4) / 0.5));
+            const inten = 0.07 + onF * (0.48 + 0.45 * clamp((v - 0.4) / 0.5));
             const d = g * 0.9;
             for (const sy of sub) {
               for (const sx of sub) {
                 const px = cx + sx * d;
                 const py = cy + sy * d;
                 const edge = Math.abs(sx) + Math.abs(sy) > 1 ? 0.86 : 1;
-                dot(px, py, g * 0.34 * (0.55 + onF * (0.37 + 0.22 * inten)), inten * edge * e);
+                dot(px, py, g * 0.34 * (0.42 + onF * (0.5 + 0.22 * inten)), inten * edge * e);
               }
             }
           }
