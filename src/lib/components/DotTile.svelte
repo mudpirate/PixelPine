@@ -76,7 +76,7 @@
       if (!w || !h) return;
       ctx.clearRect(0, 0, w, h);
       const e = clamp(state.enter);
-      const tt = time;
+      const tt = time * 0.45; // slowed down so patterns drift gently instead of blinking fast
 
       if (pattern === 'bars') {
         const n = w < 200 ? 10 : 12;
@@ -147,15 +147,15 @@
             const h1 = hash(c + 3, r + 1);
             const wave = 0.5 + 0.5 * Math.sin(tt * 1.05 + c * 0.62 + r * 1.4 + h1 * 4);
             const v = h1 * 0.45 + wave * 0.55;
-            const on = v > 0.44 ? 1 : 0;
-            const inten = on ? (0.55 + 0.45 * clamp((v - 0.4) / 0.5)) : 0.14;
+            const onF = clamp((v - 0.34) / 0.24); // soft fade in/out instead of a hard on/off blink
+            const inten = 0.14 + onF * (0.41 + 0.45 * clamp((v - 0.4) / 0.5));
             const d = g * 0.9;
             for (const sy of sub) {
               for (const sx of sub) {
                 const px = cx + sx * d;
                 const py = cy + sy * d;
                 const edge = Math.abs(sx) + Math.abs(sy) > 1 ? 0.86 : 1;
-                dot(px, py, g * 0.34 * (on ? 0.92 + 0.22 * inten : 0.55), inten * edge * e);
+                dot(px, py, g * 0.34 * (0.55 + onF * (0.37 + 0.22 * inten)), inten * edge * e);
               }
             }
           }
