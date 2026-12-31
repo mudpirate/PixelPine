@@ -76,7 +76,7 @@
       if (!w || !h) return;
       ctx.clearRect(0, 0, w, h);
       const e = clamp(state.enter);
-      const tt = time * 0.08; // very slow, consistent drift — same speed every time the section appears — patterns breathe gently instead of blinking
+      const tt = time * 0.35; // gentle, visible particle drift (timer in loop() keeps this consistent) — patterns breathe gently instead of blinking
 
       if (pattern === 'bars') {
         const n = w < 200 ? 10 : 12;
