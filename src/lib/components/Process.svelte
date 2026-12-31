@@ -640,9 +640,16 @@
       left: var(--gutter);
       right: var(--gutter);
       width: auto;
-      top: 60%;
-      height: min(21rem, 38svh);
+      top: auto;
+      bottom: 1.5rem;
+      height: min(20rem, 38svh);
       margin-top: 0;
+    }
+
+    /* Panels carry an inline -50% shift for desktop; on phones anchor every phase to the same bottom line */
+    .panel-phase {
+      transform: none !important;
+      justify-content: flex-end;
     }
 
     .phase-title {
