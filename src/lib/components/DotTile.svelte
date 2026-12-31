@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { gsap, prefersReduced } from '../motion.js';
 
-  let { pattern = 'bars', gap = 9, fps = 20, animateIn = true, alpha = 1, class: cls = '' } = $props();
+  let { pattern = 'bars', gap = 9, fps = 24, animateIn = true, alpha = 1, class: cls = '' } = $props();
 
   let canvasEl;
   let wrapEl;
@@ -76,7 +76,7 @@
       if (!w || !h) return;
       ctx.clearRect(0, 0, w, h);
       const e = clamp(state.enter);
-      const tt = time * 0.35; // gentle, visible particle drift (timer in loop() keeps this consistent) — patterns breathe gently instead of blinking
+      const tt = time * 0.55; // gentle, visible particle drift (timer in loop() keeps this consistent) — patterns breathe gently instead of blinking
 
       if (pattern === 'bars') {
         const n = w < 200 ? 10 : 12;
