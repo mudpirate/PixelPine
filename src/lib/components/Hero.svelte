@@ -75,16 +75,16 @@
     <div class="hero-content shell" bind:this={contentEl}>
       <div class="hero-left">
         <div class="hero-price-block">
-          <p class="hero-from">Your free homepage design, ready in</p>
-          <p class="hero-price"><span class="amount">48 hrs</span><span class="per">before you pay</span></p>
-          <p class="hero-perks">Starter needs no advance · 1-year domain included · No GST</p>
+          <p class="hero-from">Complimentary homepage design in</p>
+          <p class="hero-price"><span class="amount">48 hrs</span><span class="per">before any commitment</span></p>
+          <p class="hero-perks">Zero advance on Starter · 1-year domain included · No GST</p>
         </div>
         <div class="hero-ctas">
           <CTA
             variant="primary"
             size="lg"
             label="Request a quote"
-            sub="Free design within 48 hours"
+            sub="Free concept within 48 hours"
             icon="spark"
             onclick={() => scrollToTarget('#contact-card')}
           />
@@ -100,17 +100,17 @@
 
       <div class="hero-right">
         <h1 class="hero-title">
-          <span class="line-mask"><span>Websites, apps and AI</span></span>
-          <span class="line-mask"><span>agents, crafted in code.</span></span>
-          <span class="line-mask muted"><span>Shaped for your business,</span></span>
-          <span class="line-mask muted"><span>found on Google and in AI.</span></span>
+          <span class="line-mask"><span>Websites, apps, and AI</span></span>
+          <span class="line-mask"><span>agents, engineered in code.</span></span>
+          <span class="line-mask muted"><span>Tailored to your business,</span></span>
+          <span class="line-mask muted"><span>built for Google and AI search.</span></span>
         </h1>
       </div>
     </div>
 
     <div class="hero-side-note" aria-hidden="true">
       <span class="dot"></span>
-      <span>Scroll to discover</span>
+      <span>Scroll to explore</span>
     </div>
   </div>
 </section>

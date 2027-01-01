@@ -12,7 +12,7 @@
 
   const READY = readyDate();
   const LINE1 = 'Crafted in code.'.split('');
-  const LINE2 = 'Seen everywhere.'.split('');
+  const LINE2 = 'Built to be found.'.split('');
   const CARD_COUNT = PROJECTS.length + 1; // projects + "your website" card
   const LAST = CARD_COUNT - 1;
 
@@ -198,7 +198,7 @@
                 <span class="sc-kicker light">Tour &amp; travel since 1957 — Kolkata</span>
                 <h4>BHARAT<br />TIRTHA</h4>
                 <div class="sc-pipou-row">
-                  <span>Every yatra, planned with care.</span>
+                  <span>Every pilgrimage, thoughtfully planned.</span>
                   <span class="sc-round light">Explore tours →</span>
                 </div>
               </div>
@@ -209,9 +209,9 @@
                   <span class="sc-links"><i>Work</i><i>Reels</i><i>About</i></span>
                   <span class="sc-pill light">Hire me</span>
                 </div>
-                <span class="sc-kicker light">Video editor — Brands, reels &amp; long form</span>
+                <span class="sc-kicker light">Video editor — Brands, reels &amp; long-form</span>
                 <h4>Ayush Nayak<br /><em>video editor.</em></h4>
-                <p>Brand promos, fashion films and food reels that hold attention.</p>
+                <p>Brand commercials, fashion films, and culinary reels built to captivate.</p>
               </div>
               <div class="sc-cinema-media">
                 <img src={p.img} alt="Sepia film still of hills and trees" loading="lazy" />
@@ -227,7 +227,7 @@
               </div>
               <div class="sc-euph-media">
                 <img src={p.img} alt="Abstract deep blue hero visual" loading="lazy" />
-                <span class="sc-euph-tag">First on Google<br />AI Overview</span>
+                <span class="sc-euph-tag">Ranked #1 on Google<br />AI Overview</span>
               </div>
               <h4 class="sc-euph-title">CYBERNEX</h4>
               <div class="sc-euph-foot">
@@ -246,7 +246,7 @@
                 </div>
                 <span class="sc-kicker">Tax &amp; company formation — Delhi</span>
                 <h4>MISHRA<br />&amp; ASSOC.</h4>
-                <p>Income tax, GST, company formation and NRI services, in India and six countries.</p>
+                <p>Income tax, GST, company incorporation, and NRI advisory across India and six nations.</p>
                 <span class="sc-evas-link">See all services <b>→</b></span>
               </div>
             {:else}
@@ -277,9 +277,9 @@
                 <path d="M10.5 10.5l3.2 8.2 2.3-4.4 4.4-2.3-8.2-3.2 1.7 4.7" stroke-linejoin="round" />
               </svg>
             </span>
-            <p class="ready-line">Your homepage design, free — ready by</p>
+            <p class="ready-line">Your complimentary homepage concept — ready by</p>
             <p class="ready-date">{READY}</p>
-            <p class="ready-foot">Just 48 hours from your first message —<br />you’ll see it before paying a thing.</p>
+            <p class="ready-foot">Delivered within 48 hours of your first message —<br />review it before making any payment.</p>
           </div>
         </article>
       </div>
@@ -300,7 +300,7 @@
               <span class="work-count num">0{LAST + 1} <span class="soft">/ 0{LAST + 1}</span></span>
               <div>
                 <p class="work-brand">YOUR BUSINESS</p>
-                <p class="work-tag">Up next · Free design in 48 hours</p>
+                <p class="work-tag">Up next · Free homepage concept in 48 hours</p>
               </div>
             {/if}
           </div>
@@ -310,11 +310,11 @@
       <div class="work-hint" style:opacity={infoOpacity}>
         <span class="num">{String(activeIdx + 1).padStart(2, '0')} / {String(CARD_COUNT).padStart(2, '0')}</span>
         <span class="hint-rule"><i style="transform:scaleX({(activeIdx + 1) / CARD_COUNT})"></i></span>
-        <span>Keep scrolling to browse</span>
+        <span>Scroll to explore</span>
       </div>
 
       <div class="work-intro-hint" style:opacity={introHintOpacity}>
-        <span class="scroll-dot"></span> Scroll — six Pixel Pine clients, then you
+        <span class="scroll-dot"></span> Scroll — six Pixel Pine client builds, followed by yours
       </div>
     </div>
   </div>

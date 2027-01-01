@@ -64,11 +64,11 @@
       <div class="pl-word" aria-label="Pixel Pine">
         {#each 'PIXEL PINE'.split('') as ch}<span class:space={ch === ' '}>{ch === ' ' ? '\u00A0' : ch}</span>{/each}
       </div>
-      <p class="pl-tag">Websites, apps and AI agents, crafted in code.</p>
+      <p class="pl-tag">Websites, mobile apps, and AI agents — engineered in code.</p>
     </div>
 
     <div class="pl-meta">
-      <span class="pl-loading">Warming up the pixels</span>
+      <span class="pl-loading">Preparing your experience</span>
       <span class="pl-count num">{String(pct).padStart(3, '0')}%</span>
     </div>
 

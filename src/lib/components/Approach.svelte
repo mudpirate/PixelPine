@@ -23,19 +23,19 @@
         <div class="intro-lattice" aria-hidden="true"></div>
         <div class="intro-copy">
           <h2 id="approach-title" class="h2" data-lines>
-            <span class="line-mask"><span>Websites, apps and AI,</span></span>
-            <span class="line-mask soft"><span>shaped around how you work.</span></span>
+            <span class="line-mask"><span>Websites, apps, and AI,</span></span>
+            <span class="line-mask soft"><span>built around how you operate.</span></span>
           </h2>
           <p class="lead">
-            Pixel Pine is an independent studio in Noida, Uttar Pradesh, partnering with businesses
-            across India and abroad. From first sketch to launch and upkeep, we handle the design,
-            copy and code under one written quote agreed upfront. There is no monthly platform fee,
-            and GST is never added.
+            Pixel Pine is an independent digital studio based in Noida, Uttar Pradesh, serving
+            businesses across India and internationally. From initial architecture and copywriting to
+            deployment and ongoing support, every project is delivered under a single written quote—with
+            zero monthly platform fees and no GST.
           </p>
           <dl class="intro-stats">
-            <div><dt>19</dt><dd>businesses running sites we built</dd></div>
-            <div><dt>48 hrs</dt><dd>for your free homepage design</dd></div>
-            <div><dt>1 yr</dt><dd>free domain with every website</dd></div>
+            <div><dt>19</dt><dd>live client websites launched</dd></div>
+            <div><dt>48 hrs</dt><dd>for your free homepage concept</dd></div>
+            <div><dt>1 yr</dt><dd>domain included with every site</dd></div>
           </dl>
         </div>
 
@@ -52,7 +52,7 @@
               <span>AP</span>
               <span>PR</span>
             </div>
-            <span>Nomesh, Avra &amp; Prince<br /><span class="soft">The people building your project.</span></span>
+            <span>Nomesh, Avra &amp; Prince<br /><span class="soft">The dedicated team behind your build.</span></span>
           </div>
         </div>
       </article>

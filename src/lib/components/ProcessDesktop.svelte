@@ -252,9 +252,9 @@
         style:transform="translateY(calc(-50% + {(1 - band(progress, 0, 0.105, 0.0001, 0.03)) * 26}px))"
       >
         <span class="eyebrow">How we work <span class="count">— 02</span></span>
-        <span class="mobile-day num">HELLO → LIVE · FREE DESIGN IN 48 HRS</span>
+        <span class="mobile-day num">FROM INQUIRY TO LAUNCH · FREE DESIGN IN 48 HRS</span>
         <h2 id="process-title" class="phase-title">
-          Four steps,<br /><span class="soft">from hello to live.</span>
+          Four clear steps,<br /><span class="soft">from inquiry to launch.</span>
         </h2>
       </div>
 
@@ -284,11 +284,11 @@
         style:transform="translateY(calc(-50% + {(1 - finVis) * 34}px))"
         style:visibility={finVis < 0.01 ? 'hidden' : 'visible'}
       >
-        <span class="eyebrow">One-time build <span class="count">— the promise</span></span>
-        <span class="mobile-day num">OWN IT ONCE · NO MONTHLY PLATFORM FEE</span>
+        <span class="eyebrow">One-time build <span class="count">— our commitment</span></span>
+        <span class="mobile-day num">OWN IT OUTRIGHT · ZERO MONTHLY PLATFORM FEES</span>
         <p class="final-statement">
           {#each FINAL_WORDS as word, i}
-            <span class="fw" class:lit={i < wordsLit} class:accent-final={word === 'rent.'}>{word}</span>{' '}
+            <span class="fw" class:lit={i < wordsLit} class:accent-final={word === 'outright.'}>{word}</span>{' '}
           {/each}
         </p>
       </div>

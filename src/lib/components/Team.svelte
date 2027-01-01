@@ -13,16 +13,17 @@
   <div class="shell team-inner">
     <div class="team-head" data-reveal>
       <div>
-        <span class="eyebrow">The people <span class="count">— 04</span></span>
+        <span class="eyebrow">Our team <span class="count">— 04</span></span>
         <h2 id="team-title" class="team-title">
           Three people. <span class="soft">Zero handoffs.</span>
         </h2>
       </div>
       <div class="team-head-side">
         <p class="team-lead">
-          There is no account manager between you and the work, and nothing gets passed from desk
-          to desk. You speak directly to the founder, developer and sales lead who design, build
-          and launch your project — from Noida, Uttar Pradesh, for clients around the world.
+          There are no layers of account managers between you and the work, and nothing gets passed
+          from desk to desk. You collaborate directly with the founder, engineering team, and sales
+          lead who design, build, and launch your project — from Noida, Uttar Pradesh, for clients
+          worldwide.
         </p>
         <a class="team-link" href={WA_QUOTE_URL} target="_blank" rel="noopener noreferrer">
           Message the team on WhatsApp

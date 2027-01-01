@@ -20,9 +20,9 @@
   <div class="shell pm-inner">
     <header class="pm-head">
       <span class="eyebrow">How we work <span class="count">— 02</span></span>
-      <span class="pm-day num">HELLO → LIVE · FREE DESIGN IN 48 HRS</span>
+      <span class="pm-day num">FROM INQUIRY TO LAUNCH · FREE DESIGN IN 48 HRS</span>
       <h2 id="process-title" class="pm-title">
-        Four steps,<br /><span class="soft">from hello to live.</span>
+        Four clear steps,<br /><span class="soft">from inquiry to launch.</span>
       </h2>
     </header>
 
@@ -83,11 +83,11 @@
     </ol>
 
     <div class="pm-final">
-      <span class="eyebrow">One-time build <span class="count">— the promise</span></span>
-      <span class="pm-day num">OWN IT ONCE · NO MONTHLY PLATFORM FEE</span>
+      <span class="eyebrow">One-time build <span class="count">— our commitment</span></span>
+      <span class="pm-day num">OWN IT OUTRIGHT · ZERO MONTHLY PLATFORM FEES</span>
       <p class="pm-final-statement">
         {#each FINAL_WORDS as word}
-          <span class={['fw', word === 'rent.' && 'accent-final']}>{word}</span>{' '}
+          <span class={['fw', word === 'outright.' && 'accent-final']}>{word}</span>{' '}
         {/each}
       </p>
     </div>

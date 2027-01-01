@@ -70,12 +70,12 @@
       <span class="eyebrow">Plans &amp; pricing <span class="count">— 05</span></span>
       <h2 id="pricing-title" class="pricing-title">
         One project. <span class="soft">One written quote,</span><br />
-        locked in before kickoff.
+        finalized before kickoff.
       </h2>
       <p class="lead pricing-lead">
-        Everything is coded by hand rather than assembled on a website builder, so there’s no
-        monthly platform charge, no hidden extras and no GST. Pick the lightest plan that covers
-        your needs — if a smaller one will do, we’ll say so.
+        Every solution is custom-coded from the ground up rather than assembled on a website
+        builder—eliminating monthly platform fees, hidden extras, and GST. Select only the tier your
+        business needs; if a lighter plan will accomplish your goals, we will advise you accordingly.
       </p>
     </div>
 
@@ -184,14 +184,14 @@
       <div class="quote-info">
         <span class="quote-kicker">Your pick · {tab.label}</span>
         <p class="quote-title">{activePlan.name} — <span class="soft">{activePlan.hook}</span></p>
-        <p class="quote-meta">{activePlan.timeline} · {activePlan.quoteNote} · Free homepage design comes first</p>
+        <p class="quote-meta">{activePlan.timeline} · {activePlan.quoteNote} · Complimentary homepage design included</p>
       </div>
       <div class="quote-actions">
         <CTA
           variant="primary"
           size="lg"
-          label="Ask for a quote on WhatsApp"
-          sub="Confirmed in writing · No GST"
+          label="Request a quote on WhatsApp"
+          sub="Confirmed in writing · Zero GST"
           icon="spark"
           href={quoteUrl}
           newTab
@@ -201,44 +201,44 @@
           class="quote-alt"
           onclick={() => scrollToTarget('#contact-card', { offset: -10 })}
         >
-          Or request a callback
+          Request a callback
         </button>
       </div>
     </div>
 
     <div class="compare" aria-labelledby="compare-title">
       <div class="compare-head" data-reveal>
-        <span class="eyebrow">Straight pricing <span class="count">— 05.1</span></span>
+        <span class="eyebrow">Transparent pricing <span class="count">— 05.1</span></span>
         <h3 id="compare-title" class="compare-title">Built once. <span class="soft">Never rented.</span></h3>
         <p class="compare-sub">
-          You get one agreed quote in writing before kickoff. Below is precisely what appears on
-          your bill — and what never will.
+          You receive one agreed quote in writing before any work begins. Below is exactly what is
+          included in your investment—and what you will never be billed for.
         </p>
       </div>
 
       <div class="compare-grid" data-reveal>
         <article class="cmp-col cmp-build">
-          <h4>The Pixel Pine way</h4>
+          <h4>The Pixel Pine standard</h4>
           <ul>
-            <li><Icon name="check" size={17} /><span>One locked-in price, put in writing ahead of kickoff — it won’t shift midway through.</span></li>
-            <li><Icon name="check" size={17} /><span>Your homepage design, free within 48 hours — no payment needed to see it.</span></li>
-            <li><Icon name="check" size={17} /><span>Starter requires no advance. Plus, Pro and Max begin with 40% down, returned in full if the first draft isn’t right for you.</span></li>
-            <li><Icon name="check" size={17} /><span>Zero monthly platform charges, and you’ll never need a website-builder subscription.</span></li>
-            <li><Icon name="check" size={17} /><span>Hosting rides Cloudflare’s worldwide network with SSL included, without a monthly platform fee.</span></li>
-            <li><Icon name="check" size={17} /><span>Your first year of domain is free — .in with Starter and Plus, .com with Pro, or both with Max.</span></li>
-            <li><Icon name="check" size={17} /><span>Every site is written for your business and built with SEO, AEO and GEO.</span></li>
+            <li><Icon name="check" size={17} /><span>One fixed price, confirmed in writing prior to kickoff—never changing mid-project.</span></li>
+            <li><Icon name="check" size={17} /><span>Complimentary homepage design delivered within 48 hours, with zero obligation.</span></li>
+            <li><Icon name="check" size={17} /><span>No advance required on Starter. Plus, Pro, and Max begin with a 40% deposit, refunded in full if the initial draft does not meet expectations.</span></li>
+            <li><Icon name="check" size={17} /><span>Zero monthly platform fees and no recurring website-builder subscriptions.</span></li>
+            <li><Icon name="check" size={17} /><span>Global edge hosting on Cloudflare with SSL included, at no monthly platform cost.</span></li>
+            <li><Icon name="check" size={17} /><span>First-year domain registration included—.in with Starter and Plus, .com with Pro, or both with Max.</span></li>
+            <li><Icon name="check" size={17} /><span>Original business copywriting and built-in SEO, AEO, and GEO optimization.</span></li>
           </ul>
         </article>
 
         <article class="cmp-col cmp-after">
-          <h4>Once you’re live</h4>
+          <h4>Post-launch &amp; third-party costs</h4>
           <ul>
-            <li><Icon name="arrow-right" size={17} /><span>From year two, the domain renews at the registrar’s standard rate — we add nothing on top.</span></li>
-            <li><Icon name="arrow-right" size={17} /><span>Admin panels and dashboards rely on a small database in your own account, charged at real provider cost.</span></li>
-            <li><Icon name="arrow-right" size={17} /><span>For apps, remember that store review adds extra time, and iPhone releases go through your own Apple Developer account.</span></li>
-            <li><Icon name="arrow-right" size={17} /><span>Third-party bills for AI, WhatsApp and calls are confirmed in your quote upfront.</span></li>
-            <li><Icon name="arrow-right" size={17} /><span>Edits are free throughout your support window, which runs 15 days on Starter and up to 90 days on Max. Beyond that, the care plan includes up to five minor changes each month.</span></li>
-            <li><Icon name="arrow-right" size={17} /><span>Marketing is invoiced each month. Ad budgets stay separate, and a #1 ranking is never guaranteed.</span></li>
+            <li><Icon name="arrow-right" size={17} /><span>From year two onward, domains renew at standard registrar rates with zero markup from us.</span></li>
+            <li><Icon name="arrow-right" size={17} /><span>Admin panels and dashboards use a dedicated database in your own account, billed directly at provider cost.</span></li>
+            <li><Icon name="arrow-right" size={17} /><span>Mobile app timelines exclude store review periods, and iOS apps are published via your own Apple Developer account.</span></li>
+            <li><Icon name="arrow-right" size={17} /><span>Any third-party usage fees for AI APIs, WhatsApp, or telephony are disclosed upfront in your quote.</span></li>
+            <li><Icon name="arrow-right" size={17} /><span>Post-launch updates are complimentary during your support window (15 days on Starter, up to 90 days on Max). Afterward, our care plan covers up to five minor edits monthly.</span></li>
+            <li><Icon name="arrow-right" size={17} /><span>Digital marketing is billed monthly. Paid ad spend remains separate, and #1 search rankings are never guaranteed.</span></li>
           </ul>
         </article>
       </div>

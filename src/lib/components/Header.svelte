@@ -250,12 +250,12 @@
           </div>
           <span class="menu-live"><i></i> Free homepage design in 48 hours</span>
         </div>
-        <h3>Got something to build?<br /><span class="soft">Let’s write it in code.</span></h3>
-        <p>Message us on WhatsApp with a bit about your business. We’ll reply with a quote, similar sites we’ve made and a free homepage design.</p>
+        <h3>Ready to build something enduring?<br /><span class="soft">Let’s engineer it in code.</span></h3>
+        <p>Share a brief overview of your business on WhatsApp. We will respond with a written quote, relevant client work, and a complimentary homepage design.</p>
         <CTA
           variant="primary"
-          label="Ask for a quote on WhatsApp"
-          sub="No advance on Starter · No GST"
+          label="Request a quote on WhatsApp"
+          sub="Zero advance on Starter · No GST"
           icon="spark"
           onclick={() => {
             closeMenu();
@@ -278,7 +278,7 @@
 
   <div class="menu-foot shell" data-menu-extra>
     <span>India · IST (GMT+5:30)</span>
-    <span>Noida, Uttar Pradesh — working worldwide</span>
+    <span>Noida, Uttar Pradesh · Serving clients globally</span>
     <span>© 2026 Pixel Pine</span>
   </div>
 </div>

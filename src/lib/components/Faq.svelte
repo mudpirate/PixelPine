@@ -28,11 +28,11 @@
   const phoneDigits = $derived(phone.replace(/\D/g, ''));
   const phoneValid = $derived(phoneDigits.length >= 10 && phoneDigits.length <= 15);
   const needValid = $derived(need.trim().length >= 4);
-  const nameError = $derived(attempted && !nameValid ? 'Please enter your name.' : '');
+  const nameError = $derived(attempted && !nameValid ? 'Please enter your full name.' : '');
   const phoneError = $derived(
-    attempted && !phoneValid ? 'Please enter a phone or WhatsApp number (10–15 digits).' : ''
+    attempted && !phoneValid ? 'Please enter a valid phone or WhatsApp number (10–15 digits).' : ''
   );
-  const needError = $derived(attempted && !needValid ? 'Please describe what you’re looking for.' : '');
+  const needError = $derived(attempted && !needValid ? 'Please briefly describe your project requirements.' : '');
 
   function toggleItem(key) {
     const opening = openKey !== key;
@@ -109,12 +109,12 @@
 
   <div class="shell faq-inner">
     <div class="faq-head" data-reveal>
-      <span class="eyebrow">FAQ <span class="count">— 06 · {totalQuestions} answers, plain and simple</span></span>
+      <span class="eyebrow">FAQ <span class="count">— 06 · {totalQuestions} clear, direct answers</span></span>
       <div class="faq-head-row">
-        <h2 id="faq-title" class="h2">You ask. <span class="soft">We explain.</span></h2>
+        <h2 id="faq-title" class="h2">Your questions. <span class="soft">Direct answers.</span></h2>
         <p class="faq-lead">
-          From plans and payments to domains, apps and AI agents. Can’t find what you’re after?
-          Message us on WhatsApp and someone from the actual team will reply.
+          Everything you need to know about plans, billing schedules, domains, mobile apps, and AI
+          agents. Need further clarity? Message us on WhatsApp to speak directly with our team.
         </p>
       </div>
     </div>
@@ -155,18 +155,19 @@
             <span class="contact-live"><i></i> WhatsApp · Based in Noida</span>
           </div>
 
-          <h3>Describe your project.<br /><span class="soft">We’ll ring you back.</span></h3>
+          <h3>Tell us about your project.<br /><span class="soft">We will call you back.</span></h3>
           <p class="contact-copy">
-            We can ring you back, or reply on WhatsApp with a quote and examples of our work. Your
-            homepage design is free and ready within 48 hours — and Starter needs no advance.
+            Request a callback or connect with us on WhatsApp for a written quote and relevant
+            examples. Your complimentary homepage design is delivered within 48 hours—with zero
+            advance on Starter.
           </p>
 
           <div class="contact-cta">
             <CTA
               variant="primary"
               size="lg"
-              label="Message on WhatsApp"
-              sub="Quickest reply · No GST"
+              label="Message us on WhatsApp"
+              sub="Fastest response · Zero GST"
               icon="spark"
               href={WA_QUOTE_URL}
               newTab
@@ -176,7 +177,7 @@
                 <span>NS</span>
                 <span>PR</span>
               </div>
-              <span>Talk to the people<br /><b>who build it</b></span>
+              <span>Speak directly with<br /><b>the team building it</b></span>
             </div>
           </div>
 
@@ -188,7 +189,7 @@
               aria-controls="callback-panel"
               onclick={toggleForm}
             >
-              <span>Prefer a callback? Leave your number</span>
+              <span>Prefer a callback? Leave your details</span>
               <span class="email-chev" class:open={formOpen}><Icon name="chevron-down" size={18} /></span>
             </button>
 
@@ -235,11 +236,11 @@
                     </label>
 
                     <label class="field field-area" class:has-error={Boolean(needError)}>
-                      <span>How can we help? <b>*</b></span>
+                      <span>Project requirements <b>*</b></span>
                       <textarea
                         name="need"
                         rows="3"
-                        placeholder="A new website, app, AI agent…"
+                        placeholder="A business website, mobile app, AI agent, or SEO…"
                         bind:value={need}
                         aria-invalid={Boolean(needError)}
                       ></textarea>
@@ -251,19 +252,19 @@
                       <span class="btn-label"><span>Send via WhatsApp</span></span>
                     </button>
                     <p class="email-fine">
-                      WhatsApp opens with your message already filled in and ready to send. Nothing
-                      is saved on this page.
+                      Opens WhatsApp with your message pre-filled and ready to send. No data is
+                      stored on this page.
                     </p>
                   </form>
                 {:else}
                   <div class="mail-sent" role="status">
                     <span class="mail-sent-icon"><Icon name="check" size={20} /></span>
-                    <p class="mail-sent-title">Your message is drafted.</p>
+                    <p class="mail-sent-title">Your message is ready.</p>
                     <p class="mail-sent-copy">
-                      Thanks, <b>{sentName}</b>. WhatsApp should have opened in a new tab with your
-                      note. If it didn’t, <a class="sent-link" href={sentUrl} target="_blank" rel="noopener noreferrer">open WhatsApp here</a>.
+                      Thank you, <b>{sentName}</b>. WhatsApp should have opened in a new tab with
+                      your inquiry. If it did not, <a class="sent-link" href={sentUrl} target="_blank" rel="noopener noreferrer">launch WhatsApp here</a>.
                     </p>
-                    <button type="button" class="link-underline" onclick={resetRequest}>Change details</button>
+                    <button type="button" class="link-underline" onclick={resetRequest}>Edit details</button>
                   </div>
                 {/if}
               </div>
