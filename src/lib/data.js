@@ -45,8 +45,8 @@ export const TEAM = [
   {
     id: 'prince',
     name: 'Prince Raghuvanshi',
-    role: 'Sales Head',
-    short: 'Sales Head',
+    role: 'Finance Manager',
+    short: 'Finance Manager',
     initials: 'PR',
     place: 'India',
     bio: 'Your primary point of contact. He takes the time to understand how your business operates, recommends the most cost-effective plan for your goals, and ensures every quote remains transparent.',
